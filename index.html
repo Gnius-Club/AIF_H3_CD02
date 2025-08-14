@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciudadanía Digital 2: Neón</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header>
+        <h1><span class="book-icon">🧑‍💻</span> <strong>Ciudadanía Digital Misión 2:Neón</strong></h1>
+        <div class="header-widgets">
+            <div class="timer-container">
+                <span id="timer">⏱️ 00:00</span>
+                <button id="startStop">Start</button>
+                <button id="reset">Reset</button>
+            </div>
+            <div class="theme-toggle">
+                <i class="fas fa-sun"></i>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle-input">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="activity-list">
+            <h2>Actividades</h2>
+            <ul>
+                <li><a href="#activity-0">👁️</a></li>
+                <li><a href="#activity-1">1</a></li>
+                <li><a href="#activity-2">2</a></li>
+                <li><a href="#activity-3">3</a></li>
+                <li><a href="#activity-4">4</a></li>
+            </ul>
+
+            <div class="sidebar-info">
+                <p>💡 Cada actividad está cuidadosamente diseñada para involucrar a los estudiantes.</p>
+                <p>⏱️ Se proporcionan estimaciones de tiempo para cada actividad para ayudarle a mantener el rumbo.</p>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <button id="toggle-dialogues">Mostrar todos los diálogos</button>
+
+            <!-- SECCIÓN "DE UN VISTAZO" (ANTES ACTIVITY-0) -->
+            <div class="activity-card" id="activity-0">
+                <h2><span class="book-icon">📝</span> De un Vistazo: Sesión Gnius</h2>
+                <p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para el facilitador.</p>
+                <div class="overview-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+                                <th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Objetivos:</strong>
+                                    <ul>
+                                        <li>Diseñar y liderar una comunidad digital con propósito, promoviendo una cultura de respeto, participación constructiva y responsabilidad ciudadana en línea.</li>
+                                        <li>Fomentar el respeto y la inclusión.</li>
+                                        <li>Asumir el rol de moderador ético.</li>
+                                        <li>Utilizar herramientas de gestión digital.</li>
+                                        <li>Diseñar una comunidad digital con propósito: reglas, cultura, herramientas y objetivos comunes.</li>
+                                    </ul>
+                                    <strong>Secuencia de Clase:</strong>
+                                    <ul>
+                                        <li><strong class="tactic-highlight">Recuerdo Relámpago</strong></li>
+                                        <li><strong class="tactic-highlight">Conexión Ada</strong></li>
+                                        <li><strong class="tactic-highlight">Desafío Express</strong></li>
+                                        <li><strong class="tactic-highlight">Ticket de Salida/Tweet de Aprendizaje</strong></li>
+                                    </ul>
+                                    <strong>Entregable Clave:</strong>
+                                    <ul>
+                                        <li>Diseño de un "Protocolo de Intervención" de 3 pasos (Acción Pública, Acción Privada, Acción Preventiva) para gestionar un conflicto en línea.</li>
+                                        <li>"Tweet de Aprendizaje" individual con un principio personal sobre la moderación ética.</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <strong>Materiales Específicos:</strong>
+                                    <ul>
+                                        <li>Proyector o pantalla interactiva.</li>
+                                        <li>Conexión a internet estable.</li>
+                                        <li>Chat de "Ada" activo y funcionando.</li>
+                                        <li>Presentación de diapositivas.</li>
+                                    </ul>
+                                    <strong>Preparación Previa para ESTA Sesión:</strong>
+                                    <ol>
+                                        <li><strong>Revisión de Misión (Interna):</strong>
+                                            <ul>
+                                                <li>Verificar conexión a internet.</li>
+                                                <li>Asegurar disponibilidad y carga de los dispositivos físicos (ej. tabletas, ordenadores).</li>
+                                                <li>Tener la presentación de diapositivas lista y en orden.</li>
+                                                <li>Probar el chat "Ada" para asegurar su operatividad.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Familiarización:</strong> Revisar el flujo de la sesión, los diálogos sugeridos y los tiempos de cada actividad.</li>
+                                    </ol>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- FIN DE LA SECCIÓN "DE UN VISTAZO" -->
+
+            <div class="activity-card" id="activity-1">
+                <h2>⚡ Actividad 1: Recuerdo Relámpago ⏰ 5 minutos</h2>
+                <p>Activar el pensamiento analítico sobre las bases de una comunidad digital, de la misión anterior.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Recuerdo Relámpago ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 2. Recuerdo Relámpago: Duelo Relámpago.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Vamos a empezar con un duelo rápido para activar nuestra memoria estratégica. Un estudiante retará a otro con una pregunta sobre los artículos fundamentales que diseñamos para la comunidad 'Nexus' en la misión pasada. ⚔️ No pregunten cuáles eran, pregunten por el propósito estratégico de uno de ellos. (Ej: '¿Cuál era el objetivo estratégico del protocolo de admisión?'). Si el retado lo articula con claridad, toma el turno. El objetivo es recordar el 'porqué' de las reglas.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Recuerdo Relámpago ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 3. Conexión con la nueva misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"En la misión pasada, fueron los arquitectos que diseñaron la constitución. Hoy, se convierten en los líderes que deben aplicarla en el campo de batalla. Tener reglas es una cosa, saber cómo y cuándo aplicarlas en una situación de crisis real, es otra. Hoy nos movemos del diseño a la gestión activa y la moderación ética en tiempo real".</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-2">
+                <h2>⚡ Actividad 2: Conexión Ada ⏰ 20 minutos</h2>
+                <p>Fomentar una interacción autónoma y reflexiva con la plataforma, siguiendo el protocolo de comunicación.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Conexión Ada ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 4. Conexión Ada: Misión Neón.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Conéctense. Inicien saludando a Ada. Cuando les soliciten qué misión van a desbloquear, la clave es: Misión Neón. 🛠️ Ada los va a entrenar como moderadores, presentándoles casos reales de conflicto, toxicidad y dilemas de inclusión. El objetivo es que desarrollen el criterio para tomar decisiones difíciles bajo presión.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Conexión Ada ⏰ 19 minutos</h3>
+                            <p>Revisar diapositiva 5. Temporizador 20 min.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-3">
+                <h2>⚡ Actividad 3: Desafío Express ⏰ 10 minutos</h2>
+                <p>Presentar un escenario de crisis para aplicar habilidades de moderación ética y resolución de conflictos.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Desafío Express ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 6. Challenge Express: La Sala de Crisis del Moderador - Fuego Cruzado en 'Nexus'.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Alerta roja en la comunidad 'Nexus'. Un debate sobre un proyecto de reforestación se ha salido de control. Un miembro, 'Alex', critica duramente la propuesta de otro, 'Beto', llamándola 'ingenua y poco realista'. Beto responde acusando a Alex de ser 'cínico y destructivo'. Otros miembros empiezan a tomar partido, el tono escala, y el propósito original de la conversación se ha perdido en un fuego cruzado de ataques personales. <br> Ustedes son el equipo de moderadores de turno. Su misión: diseñar un plan de acción para desactivar la crisis y restaurar la cultura de la comunidad”.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Desafío Express ⏰ 5 minutos</h3>
+                            <p>Revisar diapositiva 7. Acción: Diseño del Protocolo de Intervención.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“En sus equipos, diseñen un protocolo de intervención de 3 pasos. Tienen 5 minutos para definir sus acciones. <br>
+                                <ol>
+                                    <li>Acción Pública (En el Canal): ¿Qué mensaje postean en el canal principal para detener la escalada? No es un regaño. Debe ser un mensaje que enfríe la situación, recuerde el propósito de la comunidad y redirija la conversación. Redacten el mensaje exacto.</li> 
+                                    <li>Acción Privada (Mensajes Directos): ¿Qué mensaje le envían por privado a Alex y a Beto? El objetivo no es buscar un culpable, es desescalar y recordarles las normas de debate. Redacten un borrador del mensaje que enviarían a ambos.</li> 
+                                    <li>Acción Preventiva (A Futuro): ¿Qué acción tomarán para evitar que esto vuelva a pasar? ¿Crear un nuevo canal de 'Debates Intensos'? ¿Publicar un recordatorio de las reglas de debate? ¿Organizar una sesión sobre cómo dar feedback constructivo? Definan una acción a largo plazo.</li>
+                                </ol> 
+                                Diseñen su intervención.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Desafío Express ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 8. Acción: Informe de Crisis.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Ahora, cada equipo de moderadores presentará su informe de crisis. No me expliquen todo el plan. Enfóquense en la Acción Pública. Lean el mensaje que publicarían en el canal y justifiquen por qué esa elección de palabras es la más estratégica para calmar la situación sin tomar partido y sin sonar como una autoridad represiva. Defiendan su estrategia de comunicación.”</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-4">
+                <h2>⚡ Actividad 4: Ticket de Salida/Tweet de Aprendizaje ⏰ 5 minutos</h2>
+                <p>Destilar el aprendizaje en un principio personal sobre el rol del moderador.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 10. Ticket de Salida: Principio de Moderación.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Para concluir, forjemos un principio personal. Redacten un tweet que defina la esencia de la moderación ética. <br> 📣Ejemplo del maestro: Un buen moderador no es un policía, es un jardinero. Su trabajo no es cortar las plantas, sino podar las malas hierbas para que todo el jardín pueda florecer. #ModeraciónEsCultivo <br> Ahora ustedes.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 11. Puesta en común.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Compartan su principio de moderación con un compañero. Analicen cómo sus enfoques se diferencian: ¿privilegian la regla, la diplomacia, la prevención?"</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Ticket de Salida/Tweet de Aprendizaje ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 12. Cierre de Misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Hoy no solo aplicaron reglas, gestionaron un conflicto humano. Entendieron que la moderación es una de las formas más complejas y necesarias de liderazgo en el siglo XXI. Es el arte de mantener unida a una comunidad frente a la fricción. Misión completada. ✅"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
